@@ -39,3 +39,8 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+#what i need to add to the .gitignore file is the following line:
+
+*.env.local
+
